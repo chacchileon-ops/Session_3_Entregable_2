@@ -1,0 +1,14 @@
+C:\Users\cchacchi\source\repos\InterfazNotifica\InterfazNotifica\bin\Debug\net8.0\InterfazNotifica.exe
+C:\Users\cchacchi\source\repos\InterfazNotifica\InterfazNotifica\bin\Debug\net8.0\InterfazNotifica.deps.json
+C:\Users\cchacchi\source\repos\InterfazNotifica\InterfazNotifica\bin\Debug\net8.0\InterfazNotifica.runtimeconfig.json
+C:\Users\cchacchi\source\repos\InterfazNotifica\InterfazNotifica\bin\Debug\net8.0\InterfazNotifica.dll
+C:\Users\cchacchi\source\repos\InterfazNotifica\InterfazNotifica\bin\Debug\net8.0\InterfazNotifica.pdb
+C:\Users\cchacchi\source\repos\InterfazNotifica\InterfazNotifica\obj\Debug\net8.0\InterfazNotifica.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cchacchi\source\repos\InterfazNotifica\InterfazNotifica\obj\Debug\net8.0\InterfazNotifica.AssemblyInfoInputs.cache
+C:\Users\cchacchi\source\repos\InterfazNotifica\InterfazNotifica\obj\Debug\net8.0\InterfazNotifica.AssemblyInfo.cs
+C:\Users\cchacchi\source\repos\InterfazNotifica\InterfazNotifica\obj\Debug\net8.0\InterfazNotifica.csproj.CoreCompileInputs.cache
+C:\Users\cchacchi\source\repos\InterfazNotifica\InterfazNotifica\obj\Debug\net8.0\InterfazNotifica.dll
+C:\Users\cchacchi\source\repos\InterfazNotifica\InterfazNotifica\obj\Debug\net8.0\refint\InterfazNotifica.dll
+C:\Users\cchacchi\source\repos\InterfazNotifica\InterfazNotifica\obj\Debug\net8.0\InterfazNotifica.pdb
+C:\Users\cchacchi\source\repos\InterfazNotifica\InterfazNotifica\obj\Debug\net8.0\InterfazNotifica.genruntimeconfig.cache
+C:\Users\cchacchi\source\repos\InterfazNotifica\InterfazNotifica\obj\Debug\net8.0\ref\InterfazNotifica.dll
